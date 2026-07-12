@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Everyday Bible</title>
+  <script>
+    var hash = window.location.hash;
+    if (hash && hash.indexOf('access_token') !== -1) {
+      if (hash.indexOf('type=magiclink') !== -1) {
+        window.location.href = 'everydaybible://' + hash;
+      } else if (hash.indexOf('type=signup') !== -1) {
+        window.location.href = 'https://joshrunner85.github.io/EverydayBible/email-confirmed.html';
+      } else {
+        window.location.href = 'everydaybible://' + hash;
+      }
+    }
+  </script>
+</head>
+<body style="margin:0;font-family:-apple-system,sans-serif;background:#F0F5FB;display:flex;align-items:center;justify-content:center;min-height:100vh;">
+  <p style="color:#1a2a4a;font-size:16px;">Redirecting...</p>
+</body>
+</html>
